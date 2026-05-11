@@ -5,7 +5,7 @@
   "author": "Douglas Picolotto <douglas.picolotto@gmail.com>",
   "license": "MIT",
   "dependencies": {
-    "uuid": "^3.3.2"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "mocha": "^6.1.4"
